@@ -8,7 +8,8 @@
 
 ***
 
-Complete Documentation : 
+## Complete Documentation : 
+[Click here for complete documentation](https://github.com/ASE-ProjectDeveloper/CS5551_ASE_Project/blob/master/Documentation/Increment-1/Project_Report.pdf)
 
 ##**Wireframes**
 ##Login Wireframe:
