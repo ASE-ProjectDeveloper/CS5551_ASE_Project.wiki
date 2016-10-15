@@ -9,31 +9,30 @@
 ***
 
 ## Complete Documentation : 
-[Click here for complete documentation](https://github.com/ASE-ProjectDeveloper/CS5551_ASE_Project/blob/master/Documentation/Increment-1/Project_Report.pdf)
+[Click here for complete documentation](https://github.com/ASE-ProjectDeveloper/CS5551_ASE_Project/blob/master/Documentation/Increment-2/SecondIncrementReport.pdf)
 
 ##**Wireframes**
-##Login Wireframe:
+##HomePage Wireframe:
 
-[Login Wireframe](https://github.com/ASE-ProjectDeveloper/CS5551_ASE_Project/blob/master/Documentation/Increment-1/Diagrams/Login-Wireframe.png)
+[HomePage-Wireframe](https://github.com/ASE-ProjectDeveloper/CS5551_ASE_Project/blob/master/Documentation/Increment-2/Diagrams/HomePageWireframe.jpg)
 
-![](https://github.com/ASE-ProjectDeveloper/CS5551_ASE_Project/blob/master/Documentation/Increment-1/Diagrams/Login-Wireframe.png)
-
-******
-
-##Registration Wireframe:
-
-[Registration Wireframe](https://github.com/ASE-ProjectDeveloper/CS5551_ASE_Project/blob/master/Documentation/Increment-1/Diagrams/Registration-Wireframe.png)
-
-![](https://github.com/ASE-ProjectDeveloper/CS5551_ASE_Project/blob/master/Documentation/Increment-1/Diagrams/Registration-Wireframe.png)
-
+![](https://github.com/ASE-ProjectDeveloper/CS5551_ASE_Project/blob/master/Documentation/Increment-2/Diagrams/HomePageWireframe.jpg)
 
 ******
 
-##Stress Test Wireframe:
+##Gallery Wireframe:
 
-[StreeTestWireframe](https://github.com/ASE-ProjectDeveloper/CS5551_ASE_Project/blob/master/Documentation/Increment-1/Diagrams/Stresstest-Wireframe.png)
+[Gallery-Wireframe](https://github.com/ASE-ProjectDeveloper/CS5551_ASE_Project/blob/master/Documentation/Increment-2/Diagrams/GalleryWireframe.jpg)
 
-![](https://github.com/ASE-ProjectDeveloper/CS5551_ASE_Project/blob/master/Documentation/Increment-1/Diagrams/Stresstest-Wireframe.png)
+![](https://github.com/ASE-ProjectDeveloper/CS5551_ASE_Project/blob/master/Documentation/Increment-2/Diagrams/GalleryWireframe.jpg)
+
+******
+
+##JoinClass Wireframe:
+
+[JoinClass-Wireframe](https://github.com/ASE-ProjectDeveloper/CS5551_ASE_Project/blob/master/Documentation/Increment-2/Diagrams/joinclass_wireframe.jpg)
+
+![](https://github.com/ASE-ProjectDeveloper/CS5551_ASE_Project/blob/master/Documentation/Increment-2/Diagrams/joinclass_wireframe.jpg)
 
 ************
 *************
@@ -42,33 +41,32 @@
 
 ## Class Diagram:
 
-[Class Diagram](https://github.com/ASE-ProjectDeveloper/CS5551_ASE_Project/blob/master/Documentation/Increment-1/Diagrams/Increment-1_ClassDiagram.vsdx-page-001.jpg)
+[Class Diagram](https://github.com/ASE-ProjectDeveloper/CS5551_ASE_Project/blob/master/Documentation/Increment-2/Diagrams/ClassDiagram.jpg)
 
-![](https://github.com/ASE-ProjectDeveloper/CS5551_ASE_Project/blob/master/Documentation/Increment-1/Diagrams/Increment-1_ClassDiagram.vsdx-page-001.jpg)
-
+![](https://github.com/ASE-ProjectDeveloper/CS5551_ASE_Project/blob/master/Documentation/Increment-2/Diagrams/ClassDiagram.jpg)
 *************
 
 ## Sequence Diagram:
 
-[Sequence Diagram](https://github.com/ASE-ProjectDeveloper/CS5551_ASE_Project/blob/master/Documentation/Increment-1/Diagrams/Increment-1_SequenceDiagram.vsdx-page-001.jpg)
+[SequenceDiagram](https://github.com/ASE-ProjectDeveloper/CS5551_ASE_Project/blob/master/Documentation/Increment-2/Diagrams/SequenceDiagram.jpg)
 
-![](https://github.com/ASE-ProjectDeveloper/CS5551_ASE_Project/blob/master/Documentation/Increment-1/Diagrams/Increment-1_SequenceDiagram.vsdx-page-001.jpg)
+![](https://github.com/ASE-ProjectDeveloper/CS5551_ASE_Project/blob/master/Documentation/Increment-2/Diagrams/SequenceDiagram.jpg)
 
 *****************
 
 ## Activity Diagram:
 
-[Activity Diagram](https://github.com/ASE-ProjectDeveloper/CS5551_ASE_Project/blob/master/Documentation/Increment-1/Diagrams/Increment-1_ActivityDiagram.vsdx-page-001.jpg)
+[ActivityDiagram](https://github.com/ASE-ProjectDeveloper/CS5551_ASE_Project/blob/master/Documentation/Increment-2/Diagrams/ActivityDiagram.jpg)
 
-![](https://github.com/ASE-ProjectDeveloper/CS5551_ASE_Project/blob/master/Documentation/Increment-1/Diagrams/Increment-1_ActivityDiagram.vsdx-page-001.jpg)
+![](https://github.com/ASE-ProjectDeveloper/CS5551_ASE_Project/blob/master/Documentation/Increment-2/Diagrams/ActivityDiagram.jpg)
 
 *************
 
 ## Use-Case Diagram:
 
-[UseCase Diagram](https://github.com/ASE-ProjectDeveloper/CS5551_ASE_Project/blob/master/Documentation/Increment-1/Diagrams/UseCaseDiagram.png)
+[UseCaseDiagram](https://github.com/ASE-ProjectDeveloper/CS5551_ASE_Project/blob/master/Documentation/Increment-2/Diagrams/UseCaseDiagram.jpg)
 
-![](https://github.com/ASE-ProjectDeveloper/CS5551_ASE_Project/blob/master/Documentation/Increment-1/Diagrams/UseCaseDiagram.png)
+![](https://github.com/ASE-ProjectDeveloper/CS5551_ASE_Project/blob/master/Documentation/Increment-2/Diagrams/UseCaseDiagram.jpg)
 
 ************
 
@@ -81,45 +79,60 @@
 ************
 ************
 
-##Android Screenshots
+##Screenshots
 
-##Launch Page:
+##Boards:
 
-[Launch Page](https://github.com/ASE-ProjectDeveloper/CS5551_ASE_Project/blob/master/Documentation/Increment-1/Screenshot/LaunchPage.png)
+[Boards](https://github.com/ASE-ProjectDeveloper/CS5551_ASE_Project/blob/master/Documentation/Increment-2/Screenshots/Boards.PNG)
 
-![](https://github.com/ASE-ProjectDeveloper/CS5551_ASE_Project/blob/master/Documentation/Increment-1/Screenshot/LaunchPage.png)
-
-***********
-
-##Login Page:
-
-[Login Page](https://github.com/ASE-ProjectDeveloper/CS5551_ASE_Project/blob/master/Documentation/Increment-1/Screenshot/LoginPage.png)
-
-![](https://github.com/ASE-ProjectDeveloper/CS5551_ASE_Project/blob/master/Documentation/Increment-1/Screenshot/LoginPage.png)
+![](https://github.com/ASE-ProjectDeveloper/CS5551_ASE_Project/blob/master/Documentation/Increment-2/Screenshots/Boards.PNG)
 
 ***********
 
-##Registration Page:
+##Burndown Chart:
 
-[Registration Page](https://github.com/ASE-ProjectDeveloper/CS5551_ASE_Project/blob/master/Documentation/Increment-1/Screenshot/RegistrationPage.png)
+[BurnDownChart](https://github.com/ASE-ProjectDeveloper/CS5551_ASE_Project/blob/master/Documentation/Increment-2/Screenshots/BurndownChart.PNG)
 
-![](https://github.com/ASE-ProjectDeveloper/CS5551_ASE_Project/blob/master/Documentation/Increment-1/Screenshot/RegistrationPage.png)
-
-***********
-
-##Settings Page:
-
-[Settings](https://github.com/ASE-ProjectDeveloper/CS5551_ASE_Project/blob/master/Documentation/Increment-1/Screenshot/Settings.png)
-
-![](https://github.com/ASE-ProjectDeveloper/CS5551_ASE_Project/blob/master/Documentation/Increment-1/Screenshot/Settings.png)
+![](https://github.com/ASE-ProjectDeveloper/CS5551_ASE_Project/blob/master/Documentation/Increment-2/Screenshots/BurndownChart.PNG)
 
 ***********
 
-##Stress Test Page:
+##Home Page:
 
-[Stress Test Page](https://github.com/ASE-ProjectDeveloper/CS5551_ASE_Project/blob/master/Documentation/Increment-1/Screenshot/StressTestPage.png)
+[HomePage](https://github.com/ASE-ProjectDeveloper/CS5551_ASE_Project/blob/master/Documentation/Increment-2/Screenshots/HomePage.png)
 
-![](https://github.com/ASE-ProjectDeveloper/CS5551_ASE_Project/blob/master/Documentation/Increment-1/Screenshot/StressTestPage.png)
+![](https://github.com/ASE-ProjectDeveloper/CS5551_ASE_Project/blob/master/Documentation/Increment-2/Screenshots/HomePage.png)
+
+***********
+##Gallery Page:
+
+[GalleryPage](https://github.com/ASE-ProjectDeveloper/CS5551_ASE_Project/blob/master/Documentation/Increment-2/Screenshots/Gallery.png)
+
+![](https://github.com/ASE-ProjectDeveloper/CS5551_ASE_Project/blob/master/Documentation/Increment-2/Screenshots/Gallery.png)
+
+***********
+
+##Side Menu:
+
+[SideMenu](https://github.com/ASE-ProjectDeveloper/CS5551_ASE_Project/blob/master/Documentation/Increment-2/Screenshots/SideMenu.png)
+
+![](https://github.com/ASE-ProjectDeveloper/CS5551_ASE_Project/blob/master/Documentation/Increment-2/Screenshots/SideMenu.png)
+
+***********
+
+##Youtube Player:
+
+[Youtube Player](https://github.com/ASE-ProjectDeveloper/CS5551_ASE_Project/blob/master/Documentation/Increment-2/Screenshots/YoutubeVideos.png)
+
+![](https://github.com/ASE-ProjectDeveloper/CS5551_ASE_Project/blob/master/Documentation/Increment-2/Screenshots/YoutubeVideos.png)
+
+***********
+
+##Gallery:
+
+[GalleryPage](https://github.com/ASE-ProjectDeveloper/CS5551_ASE_Project/blob/master/Documentation/Increment-2/Screenshots/Gallery.png)
+
+![](https://github.com/ASE-ProjectDeveloper/CS5551_ASE_Project/blob/master/Documentation/Increment-2/Screenshots/Gallery.png)
 
 ***********
 *************
