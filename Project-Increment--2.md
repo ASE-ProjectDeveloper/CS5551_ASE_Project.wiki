@@ -14,9 +14,9 @@
 ##**Wireframes**
 ##HomePage Wireframe:
 
-[HomePage-Wireframe](https://github.com/ASE-ProjectDeveloper/CS5551_ASE_Project/blob/master/Documentation/Increment-2/Diagrams/HomePageWireframe.jpg)
+[HomePage wireframe](https://github.com/ASE-ProjectDeveloper/CS5551_ASE_Project/blob/master/Documentation/Increment-2/Diagrams/HomePage-Wireframe.jpg)
 
-![](https://github.com/ASE-ProjectDeveloper/CS5551_ASE_Project/blob/master/Documentation/Increment-2/Diagrams/HomePageWireframe.jpg)
+![](https://github.com/ASE-ProjectDeveloper/CS5551_ASE_Project/blob/master/Documentation/Increment-2/Diagrams/HomePage-Wireframe.jpg)
 
 ******
 
