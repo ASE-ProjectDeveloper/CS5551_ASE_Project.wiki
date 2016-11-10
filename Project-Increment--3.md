@@ -16,7 +16,7 @@
 
 [ArticlesAPI](https://github.com/ASE-ProjectDeveloper/CS5551_ASE_Project/blob/master/Documentation/Increment-3/Screenshots/Articles_API.jpg)
 
-![]([ArticlesAPI](https://github.com/ASE-ProjectDeveloper/CS5551_ASE_Project/blob/master/Documentation/Increment-3/Screenshots/Articles_API.jpg))
+![]([ArticlesAPI](https://github.com/ASE-ProjectDeveloper/CS5551_ASE_Project/blob/master/Documentation/Increment-3/Screenshots/Articles_API.jpg)
 
 ******
 
